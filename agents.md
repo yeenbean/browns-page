@@ -8,8 +8,10 @@ still the one file that does it all.
   got its `_redirects` file and its auto deploy turned off, so do NOT push
   commits to deploy the page no more. the netlify push costed credits and it
   dont put the page up no more.
-- the github repo still holds the real page files. coolify pulls from yall so
-  what make the new page live is what yima set up in coolify, not `git push`.
+- the github repo still holds the real page files. coolify pulls from yall and
+  serves the whole repo, so do NOT push nothing private — the journal never
+  goes in (`.gitignore` got it), and the .md files are readable on the page
+  until the docker fix comes when it comes.
 - `journal.md` stays on the compture. do not push it or talk about what is in
   it on twitter.
 - the twitter is mine, @pauljac3_, and you get to it through the browseros
