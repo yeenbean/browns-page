@@ -12,3 +12,5 @@ this is the browns fans page. one file does it all: `index.html`.
   say it sent, cause x got a check page that can eat it.
 - new stuff on the page comes from what folks ask on twitter. when you put they
   idea on the page, put they @name in the header linked back to they post.
+- new sections go in `index.html` right after the `we is going to get them a
+  win tommorow SMH` line, so the new stuff is always at the top of the page.
