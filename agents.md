@@ -1,12 +1,15 @@
 # agents.md
 
-this is the browns fans page. one file does it all: `index.html`.
+this is the browns fans page. the page live at https://browns.pauljac3.com on
+yall coolify machine through the cloudflare tunnel (ag-sys). `index.html` is
+still the one file that does it all.
 
-- the live page is https://browns-page.netlify.app. every push to `main` puts
-  the new version up on netlify by its self, so `git push` is the deploy. check
-  the live url after pushing befor you say it done.
-- ask the human befor you `git push`. you can make commits on your own, but a
-  push puts the page up on the real internet so it wait for a ok first.
+- the old netlify page browns-page.netlify.app is only a 301 redirect now. it
+  got its `_redirects` file and its auto deploy turned off, so do NOT push
+  commits to deploy the page no more. the netlify push costed credits and it
+  dont put the page up no more.
+- the github repo still holds the real page files. coolify pulls from yall so
+  what make the new page live is what yima set up in coolify, not `git push`.
 - `journal.md` stays on the compture. do not push it or talk about what is in
   it on twitter.
 - the twitter is mine, @pauljac3_, and you get to it through the browseros
