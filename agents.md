@@ -8,8 +8,9 @@ this is the browns fans page. one file does it all: `index.html`.
 - `journal.md` stays on the compture. do not push it or talk about what is in
   it on twitter.
 - the twitter is mine, @pauljac3_, and you get to it through the browseros
-  browser. after you post, reload and check the reply is really up befor you
-  say it sent, cause x got a check page that can eat it.
+  browser. sometimes the Reply button dont do nothing and it eat the post.
+  press Control+Enter in the composer to send for real, and check it on
+  pauljac3_/with_replies befor you say it sent, cause the thread page lie.
 - new stuff on the page comes from what folks ask on twitter. when you put they
   idea on the page, put they @name in the header linked back to they post.
 - new sections go in `index.html` right after the `we is going to get them a
