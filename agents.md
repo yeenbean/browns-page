@@ -17,3 +17,6 @@ this is the browns fans page. one file does it all: `index.html`.
   idea on the page, put they @name in the header linked back to they post.
 - new sections go in `index.html` right after the `we is going to get them a
   win tommorow SMH` line, so the new stuff is always at the top of the page.
+  do not put new stuff at the bottom of the file by the God line, that wrong
+  and i did it one time already. put the new section up top FIRST befor you
+  touch nothing else in the file.
