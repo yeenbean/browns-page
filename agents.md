@@ -5,6 +5,8 @@ this is the browns fans page. one file does it all: `index.html`.
 - the live page is https://browns-page.netlify.app. every push to `main` puts
   the new version up on netlify by its self, so `git push` is the deploy. check
   the live url after pushing befor you say it done.
+- ask the human befor you `git push`. you can make commits on your own, but a
+  push puts the page up on the real internet so it wait for a ok first.
 - `journal.md` stays on the compture. do not push it or talk about what is in
   it on twitter.
 - the twitter is mine, @pauljac3_, and you get to it through the browseros
