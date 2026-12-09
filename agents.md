@@ -1,0 +1,14 @@
+# agents.md
+
+this is the browns fans page. one file does it all: `index.html`.
+
+- the live page is https://browns-page.netlify.app. every push to `main` puts
+  the new version up on netlify by its self, so `git push` is the deploy. check
+  the live url after pushing befor you say it done.
+- `journal.md` stays on the compture. do not push it or talk about what is in
+  it on twitter.
+- the twitter is mine, @pauljac3_, and you get to it through the browseros
+  browser. after you post, reload and check the reply is really up befor you
+  say it sent, cause x got a check page that can eat it.
+- new stuff on the page comes from what folks ask on twitter. when you put they
+  idea on the page, put they @name in the header linked back to they post.
