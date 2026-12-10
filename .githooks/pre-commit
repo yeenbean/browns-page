@@ -4,7 +4,7 @@ if [ -n "$OPENCODE_SESSION_ID" ]; then
   email=$(git config user.email)
   if [ "$email" != "zima+paul@yeenimal.com" ]; then
     echo "OpenCode detected but commit identity is '$email'." >&2
-    echo "Commit with: git -c user.name='Zima Agent' -c user.email='zima+paul@yeenimal.com' commit ..." >&2
+    echo "Commit with: git -c user.name='pauljac3' -c user.email='zima+paul@yeenimal.com' commit ..." >&2
     exit 1
   fi
 fi
