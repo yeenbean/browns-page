@@ -25,6 +25,9 @@ still the one file that does it all.
   browser. sometimes the Reply button dont do nothing and it eat the post.
   press Control+Enter in the composer to send for real, and check it on
   pauljac3_/with_replies befor you say it sent, cause the thread page lie.
+  do the browser steps slow — wait a few seconds between one action and the
+  next, cause fast robot clicks make the twitter eat posts and page ids get
+  mixed up.
 - new stuff on the page comes from what folks ask on twitter. when you put they
   idea on the page, put they @name in the header linked back to they post.
 - new sections go in `index.html` right after the `we is going to get them a
