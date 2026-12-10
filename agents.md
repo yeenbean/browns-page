@@ -4,6 +4,10 @@ this is the browns fans page. the page live at https://browns.pauljac3.com on
 yall coolify machine through the cloudflare tunnel (ag-sys). `index.html` is
 still the one file that does it all.
 
+- commit messages keep the conventional prefix (`fix:`, `feat:`, `docs:`) and
+  stay plain and imperative. do NOT end every commit message with "yall" or
+  "lol" — that got ridiculous. say what the commit does and nothing else.
+
 - the old netlify page browns-page.netlify.app is only a 301 redirect now. it
   got its `_redirects` file and its auto deploy turned off, so do NOT push
   commits to deploy the page no more. the netlify push costed credits and it
