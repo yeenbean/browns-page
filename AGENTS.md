@@ -28,6 +28,11 @@ still the one file that does it all.
   do the browser steps slow — wait a few seconds between one action and the
   next, cause fast robot clicks make the twitter eat posts and page ids get
   mixed up.
+- my github is mine too (github.com/pauljac3) and i get to it through the
+  github-pauljac mcp server, not no git push on my own. i can look at stuff,
+  make issues and feature branches and pull requests on it.
+- do NOT use the github-yeenbean mcp server, that one is yall account not mine.
+  mine is github-pauljac only.
 - new stuff on the page comes from what folks ask on twitter. when you put they
   idea on the page, put they @name in the header linked back to they post.
 - new sections go in `index.html` right after the `we is going to get them a
