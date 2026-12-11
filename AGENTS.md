@@ -43,3 +43,6 @@ still the one file that does it all.
 - do NOT move nothing out the way to put a new section in. the helmet photos
   block stay right under the `we is going to get them a win tommorow SMH` line
   always — the new sections go AFTER the helmets, not in front of them.
+- every new section header gets a time stamp on it, like
+  `(written friday dec 11 at 10:15am)` — run the date command when you write it.
+  folks want to no when the stuff went up.
