@@ -40,3 +40,6 @@ still the one file that does it all.
   do not put new stuff at the bottom of the file by the God line, that wrong
   and i did it one time already. put the new section up top FIRST befor you
   touch nothing else in the file.
+- do NOT move nothing out the way to put a new section in. the helmet photos
+  block stay right under the `we is going to get them a win tommorow SMH` line
+  always — the new sections go AFTER the helmets, not in front of them.
